@@ -1,0 +1,249 @@
+/* ===============================
+   STYLE GLOBAL
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===============================
+   HEADER & NAVBAR
+================================ */
+header {
+  background-color: #1e1e2f;
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: white;
+  font-size: 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: inline-flex; /* navigation inline */
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00c6ff;
+}
+
+/* ===============================
+   SECTIONS
+================================ */
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e1e2f;
+}
+
+/* ===============================
+   ABOUT SECTION
+================================ */
+#a-propos ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+#a-propos li {
+  margin-bottom: 5px;
+}
+
+/* ===============================
+   AUDIO
+================================ */
+audio {
+  margin-top: 15px;
+  width: 100%;
+}
+
+/* ===============================
+   PROJETS
+================================ */
+#travaux article {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+#travaux a {
+  color: #0077ff;
+  text-decoration: none;
+}
+
+#travaux a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   TABLEAU (CV)
+================================ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #1e1e2f;
+  color: white;
+}
+
+/* ===============================
+   FORMULAIRE
+================================ */
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background-color: #1e1e2f;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button:hover {
+  background-color: #00c6ff;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+  background: #1e1e2f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+/* ===== BOUTONS ===== */
+.menu-toggle,
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: white;
+  display: none;
+}
+
+/* ===== ANIMATION ===== */
+section {
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== DARK MODE ===== */
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+.dark-mode header,
+.dark-mode footer {
+  background-color: #000;
+}
+
+.dark-mode section {
+  background-color: #1e1e1e;
+}
+
+.dark-mode a {
+  color: #00c6ff;
+}
+
+/* ===== RESPONSIVE MENU ===== */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #1e1e2f;
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+}
